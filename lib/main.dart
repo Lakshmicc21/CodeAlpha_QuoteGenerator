@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 
 void main() => runApp(const QuoteApp());
 
-class QuoteApp extends StatelessWidget {
+class QuoteApp extends StatelessWidget { 
   const QuoteApp({super.key});
 
   @override
